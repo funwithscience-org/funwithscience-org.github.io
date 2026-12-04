@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does the scaphe sundial result preclude a flat earth? | Fun With Science</title>
+<meta name="description" content="Eight photographs of a 3D-printed scaphe sundial, worked step by step from the raw images to the sun’s direction, then compared with a flat-map sun at any height. The flat map misses seven of eight shadows by 11° to 26°.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fun With Science">
+<meta property="og:title" content="Does the scaphe sundial result preclude a flat earth?">
+<meta property="og:description" content="Eight photographs of a 3D-printed scaphe sundial, worked step by step from the raw images to the sun’s direction, then compared with a flat-map sun at any height. The flat map misses seven of eight shadows by 11° to 26°.">
+<meta property="og:url" content="https://funwithscience.net/scaphe-sundial/">
+<meta property="og:image" content="https://funwithscience.net/scaphe-sundial/img/f5_rays.jpg">
+<link rel="canonical" href="https://funwithscience.net/scaphe-sundial/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0}
+body{background:#0A1320;color:#F3EFE6;font-family:'Inter',Arial,sans-serif;line-height:1.55}
+.wrap{max-width:1100px;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+.top a,.narr a,.intro a,.toc a,footer a{color:#58B4E5}
+.top{font-size:.9rem;margin:0 0 1.5rem}
+.wrap>h1{font-family:'Space Grotesk',Arial,sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.1;margin:0 0 1rem}
+.intro{color:#B9C6D6;font-size:1.05rem;max-width:820px;margin:0 0 .8rem}
+.toc{columns:2;column-gap:2rem;font-size:.92rem;color:#8FA3BA;padding-left:1.4rem;margin:1.5rem 0 2.5rem}
+.toc li{margin:.15rem 0;break-inside:avoid}
+.s{margin:0 0 2.6rem}
+.num{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 .4rem}
+.num a{color:#8FA3BA;text-decoration:none}
+.frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:8px;border:1px solid #2A3F5C;background:#0E1A2B}
+.frame>.slide{position:absolute;left:0;top:0;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;transform-origin:0 0;transform:scale(var(--k,0.55))}
+.narr{color:#B9C6D6;font-size:.98rem;max-width:900px;margin:.8rem 0 0}
+.narr strong{color:#F5A524;font-weight:600}
+footer{border-top:1px solid #2A3F5C;margin-top:3rem;padding-top:1.2rem;font-size:.85rem;color:#8FA3BA}
+@media (max-width:640px){.toc{columns:1}}
+
+.slide {
+  background: #0E1A2B;
+  color: #F3EFE6;
+  font-family: 'Inter', Arial, sans-serif;
+  padding: 128px;
+  display: flex;
+  flex-direction: column;
+}
+.slide.alt { background: #16263D; }
+.slide.accent { background: #F5A524; color: #0E1A2B; }
+.slide.center { justify-content: center; }
+.slide .eyebrow {
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #F5A524;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+.slide.accent .eyebrow { color: #0E1A2B; }
+.slide h1 {
+  font-family: 'Space Grotesk', Arial, sans-serif;
+  font-size: 112px;
+  line-height: 1.03;
+  font-weight: 600;
+  margin: 0;
+}
+.slide h2 {
+  font-family: 'Space Grotesk', Arial, sans-serif;
+  font-size: 64px;
+  line-height: 1.08;
+  font-weight: 600;
+  margin: 0 0 40px;
+}
+.slide h3 {
+  font-family: 'Space Grotesk', Arial, sans-serif;
+  font-size: 36px;
+  line-height: 1.15;
+  font-weight: 600;
+  margin: 0 0 12px;
+  color: #F3EFE6;
+}
+.slide .body {
+  font-size: 30px;
+  line-height: 1.4;
+  color: #B9C6D6;
+  margin: 0;
+}
+.slide .lead {
+  font-size: 40px;
+  line-height: 1.3;
+  color: #F3EFE6;
+  margin: 0;
+}
+.slide.accent .lead { color: #0E1A2B; }
+.slide .note {
+  font-size: 24px;
+  line-height: 1.4;
+  color: #8FA3BA;
+  margin: 0;
+}
+.slide .card .note { color: #B9C6D6; font-size: 26px; }
+.slide .hi { color: #F5A524; font-weight: 600; }
+.slide .blue { color: #58B4E5; font-weight: 600; }
+.slide .row {
+  display: flex;
+  gap: 56px;
+  align-items: flex-start;
+}
+.slide .col {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.slide .fig {
+  object-fit: contain;
+  border-radius: 8px;
+}
+.slide .card {
+  background: #16263D;
+  border-radius: 12px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.slide.alt .card { background: #0E1A2B; }
+.slide .big {
+  font-family: 'Space Grotesk', Arial, sans-serif;
+  font-size: 96px;
+  line-height: 1;
+  font-weight: 600;
+  color: #F5A524;
+  margin: 0;
+}
+.slide .big.cool { color: #58B4E5; }
+.slide .t {
+  border-collapse: collapse;
+  font-size: 28px;
+  color: #F3EFE6;
+}
+.slide .t th {
+  font-weight: 600;
+  text-align: left;
+  color: #F5A524;
+  font-size: 24px;
+  padding: 8px 32px 8px 0;
+  border-bottom: 2px solid #2A3F5C;
+}
+.slide .t td {
+  padding: 8px 32px 8px 0;
+  border-bottom: 1px solid #2A3F5C;
+}
+.slide .foot {
+  position: absolute;
+  left: 128px;
+  bottom: 64px;
+  width: 1664px;
+  font-size: 24px;
+  color: #8FA3BA;
+  margin: 0;
+}
+.slide.accent .foot { color: #0E1A2B; }
+.slide .t th:first-child, .slide .t td:first-child, .slide .t.nw th, .slide .t.nw td { white-space: nowrap; }
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="top"><a href="/">&larr; Fun With Science</a></p>
+<h1>Does the scaphe sundial result preclude a flat earth?</h1>
+<p class="intro">Eight photographs of a 3D-printed scaphe sundial, taken on 5 April 2026 in Arkansas, worked step by step from the raw images to the sun&rsquo;s direction and then compared with a sun above a flat map at any height. The question is narrow: does this test rule out that flat map? Whether it proves a globe is left for later.</p>
+<p class="intro">Photographs and dial model: <a href="https://sites.google.com/view/helpingflatearthers">Helping Flat Earthers</a>. The slides below are the full working, with the narration for each. Hand-marked points, assumptions and the checks on the hour-line labelling are in the last five slides.</p>
+<ol class="toc">
+<li><a href="#cover">Does this sundial result preclude a flat earth?</a></li>
+<li><a href="#question">What would count as ruling it out</a></li>
+<li><a href="#raw">Eight photographs, one day</a></li>
+<li><a href="#instrument">The dial’s geometry, measured from its published 3D model</a></li>
+<li><a href="#fit">The model’s grid, laid over the photograph</a></li>
+<li><a href="#reading">The 1:10:03 pm photograph</a></li>
+<li><a href="#eight">The same reading on every photograph</a></li>
+<li><a href="#oneimage">Every shadow, mapped onto one photograph</a></li>
+<li><a href="#skypath">Reverse each ray to place the sun in the sky</a></li>
+<li><a href="#rate">A steady 15° per hour across the dial’s own hour lines</a></li>
+<li><a href="#north">The 1:10 pm frame is consistent with a dial facing north</a></li>
+<li><a href="#flatrule">On a flat map, the ground point sets the bearing</a></li>
+<li><a href="#flatsky">Each strip is where a flat-map sun must be</a></li>
+<li><a href="#flatphoto">Where the flat map puts each shadow, and where it fell</a></li>
+<li><a href="#numbers">Bearing difference, predicted minus measured</a></li>
+<li><a href="#height">Changing the height cannot change the bearing</a></li>
+<li><a href="#heightcost">And the height that fits is not one height</a></li>
+<li><a href="#freedom">Give the flat map every freedom</a></li>
+<li><a href="#verdict">Yes, for the flat map tested.</a></li>
+<li><a href="#limits">The limits of this result</a></li>
+<li><a href="#method">Inputs, method and assumptions</a></li>
+<li><a href="#picks">The points marked by hand</a></li>
+<li><a href="#rimshift">The check that carries the result</a></li>
+<li><a href="#rimscores">The same check as a number</a></li>
+<li><a href="#rim">Where the score ties, the overlay decides</a></li>
+</ol>
+<article class="s" id="cover">
+<p class="num"><a href="#cover">Slide 1 of 25</a></p>
+<div class="frame"><div class="slide center">
+<p class="eyebrow">Scaphe sundial · Arkansas · 5 April 2026</p>
+<h1>Does this sundial result preclude a flat earth?</h1>
+<p class="lead" style="margin-top:48px;width:1300px">Eight photographs and one printed dial, worked from the raw data to an answer.</p>
+<p class="foot">Photographs and dial model: <a href="https://sites.google.com/view/helpingflatearthers" style="color:inherit;text-decoration:underline">Helping Flat Earthers</a> (sites.google.com/view/helpingflatearthers). Hand-marked points and assumptions are listed at the end.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> This deck takes the eight scaphe sundial photographs from 5 April 2026 and works them from scratch. No earth model enters the measurements; models are only compared with them afterwards. The question is narrow: do these measurements rule out a sun above a flat map?</p>
+</article>
+<article class="s" id="question">
+<p class="num"><a href="#question">Slide 2 of 25</a></p>
+<div class="frame"><div class="slide alt">
+<p class="eyebrow">The test</p>
+<h2>What would count as ruling it out</h2>
+<div class="row" style="margin-top:24px;align-items:stretch">
+<div class="card" style="width:517px">
+<h3>The claim under test</h3>
+<p class="body">The earth is the flat map centred on the north pole. The sun sits above the point on that map where it is overhead, at any height. Normal physics applies.</p>
+</div>
+<div class="card" style="width:517px">
+<h3>What that predicts</h3>
+<p class="body">The compass bearing to the sun equals the bearing to that ground point. Height changes how high the sun looks, never its bearing.</p>
+</div>
+<div class="card" style="width:517px">
+<h3>Pass or fail</h3>
+<p class="body">Measure the sun’s bearing from each photo. Within three times the combined uncertainty of the flat-map bearing: not ruled out. Beyond that: ruled out.</p>
+</div>
+</div>
+<p class="foot">This rule was written down after the measurements. The misses turn out 3.6 to 14 times the uncertainty, so the verdict does not hang on where the line is drawn.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> First, fix what the test is. The flat model being tested puts the sun above its ground point on the north-pole-centred map, and lets the height be anything. That model still makes one firm prediction: the bearing. If the measured bearings fall inside the predicted band, the result does not rule the model out.</p>
+</article>
+<article class="s" id="raw">
+<p class="num"><a href="#raw">Slide 3 of 25</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Step 1 · Raw data</p>
+<h2>Eight photographs, one day</h2>
+<img class="fig" src="img/f1_raw.jpg" alt="Contact sheet of the eight sundial photographs, each labelled with its time from 11:09:53 to 18:08:45 CDT" style="width:1232px;height:590px">
+<p class="note" style="margin-top:20px">Published as “35th North Latitude, Arkansas”. Samsung S22 Ultra, 23 mm lens. Times from the file names, to the second. Shown: 1080-pixel working screenshots, cropped.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> These are the eight photographs, roughly an hour apart, from late morning to early evening. Each was taken from a different position, so nothing can be read off by eye across photos. The times come from the camera file names.</p>
+</article>
+<article class="s" id="instrument">
+<p class="num"><a href="#instrument">Slide 4 of 25</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Step 2 · The instrument</p>
+<h2>The dial’s geometry, measured from its published 3D model</h2>
+<div class="row">
+<table class="t" style="width:940px">
+<tr><th>Feature</th><th>Measured from the 35° model file</th></tr>
+<tr><td>Bowl</td><td>Sphere, inner radius 119.5 mm</td></tr>
+<tr><td>Polar axis</td><td>Tilted 35.000° above horizontal</td></tr>
+<tr><td>Hour lines</td><td>Exactly 15° apart around the axis</td></tr>
+<tr><td>Date lines</td><td>0°, +11.0°, −12.0°, ±20.1°, ±23.6°</td></tr>
+<tr><td>Gnomon tip</td><td>2 mm ball centred on the sphere’s centre</td></tr>
+</table>
+<div class="col" style="width:668px">
+<div class="card">
+<h3>How a scaphe reads</h3>
+<p class="body">The tip’s shadow lands on the bowl directly opposite the sun. The hour line under it gives the sun’s angle around the axis. The date line gives its angle above the equator plane.</p>
+</div>
+<p class="note">The earlier 36° file is a different build: radius 120.0 mm, no 0° line, date lines at ±11.9°, ±20.3° and ±23.5°.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> The dial was 3D printed from a published model, so its geometry can be measured from the file. The bowl is part of a sphere, the gnomon tip sits at the centre, and the engraved lines are at known angles. That makes the bowl a protractor for the sun’s direction. The 35 degree model is not just the 36 degree one re-tilted; the radius and the date lines differ.</p>
+</article>
+<article class="s" id="fit">
+<p class="num"><a href="#fit">Slide 5 of 25</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Step 3 · Does the printed dial match the model?</p>
+<h2>The model’s grid, laid over the photograph</h2>
+<div class="row">
+<img class="fig" src="img/f2_overlay.jpg" alt="The 1:10 pm photograph with the model’s hour lines in red and date lines in green drawn over the engraved grooves; they coincide across the whole bowl" style="width:910px;height:640px">
+<div class="col" style="width:698px">
+<div class="card">
+<p class="big">≈ 1 px</p>
+<p class="body">RMS distance between the model’s lines and the grooves, over the 60 to 80% of grid points with a groove found within 3 px (820 to 1,860 per photo).</p>
+</div>
+<p class="body">Six unknowns are fitted per photo: where the camera was and which way it pointed. The lens is fixed from the phone’s stated 23 mm (1,537 px here; left free, the fits give 1,514 to 1,550).</p>
+<p class="note">Red: hour lines. Green: date lines. The bowl’s rim fixes which hour line is which; see the last three slides.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> To measure anything from a photo we need to know where the camera was. The model’s grid is projected into the photo and the camera position adjusted until the lines sit on the engraved grooves. They agree to about one pixel on all eight photos, wherever a groove was detected.</p>
+</article>
+<article class="s" id="reading">
+<p class="num"><a href="#reading">Slide 6 of 25</a></p>
+<div class="frame"><div class="slide alt">
+<p class="eyebrow">Step 4 · Reading one shadow</p>
+<h2>The 1:10:03 pm photograph</h2>
+<div class="row">
+<img class="fig" src="img/f3_reading.jpg" alt="Close-up of the 1:10 pm shadow: its tip lies on the 12 o’clock hour line, between the 0 degree and +11 degree date lines" style="width:640px;height:640px">
+<div class="col" style="width:968px">
+<p class="lead">The shadow tip sits on the dial’s 12 o’clock line, a little above the 0° date line.</p>
+<div class="row" style="gap:28px">
+<div class="card" style="width:470px">
+<p class="big">+0.2°</p>
+<p class="body">Hour angle: how far around the axis, past the 12 o’clock line.</p>
+</div>
+<div class="card" style="width:470px">
+<p class="big">5.3°</p>
+<p class="body">Declination: how far above the dial’s equator plane.</p>
+</div>
+</div>
+<p class="note">The dial’s north end is at the bottom of this view.</p>
+<p class="body">Method: follow the camera’s line of sight through the tip’s pixel until it meets the bowl, then read the grid at that point.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Take the 1:10 photo first. The shadow of the gnomon’s edge runs along the 12 o’clock hour line and ends between two date lines. Following the camera’s line of sight to the bowl gives the exact grid position of the tip: a fifth of a degree past the 12 o’clock line, and five point three degrees of declination.</p>
+</article>
+<article class="s" id="eight">
+<p class="num"><a href="#eight">Slide 7 of 25</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Step 5 · All eight</p>
+<h2>The same reading on every photograph</h2>
+<img class="fig" src="img/f4_all.jpg" alt="All eight photographs with the fitted grid and the shadow tip ringed; hour angle readings run from −29.2 to +75.4 degrees and declination from 5.0 to 6.7 degrees" style="width:1294px;height:620px">
+<p class="note" style="margin-top:20px">Orange ring: the shadow tip. The hour angle steps by about 15° from one photo to the next. The declination stays between 5° and 7°.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> The same procedure on all eight. Each photo gets its own camera fit, and the shadow tip is read against the grid. The hour angle climbs by about fifteen degrees each hour, and the declination barely moves.</p>
+</article>
+<article class="s" id="oneimage">
+<p class="num"><a href="#oneimage">Slide 8 of 25</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Step 6 · One image, eight measurements</p>
+<h2>Every shadow, mapped onto one photograph</h2>
+<div class="row">
+<img class="fig" src="img/f5_rays.jpg" alt="The 1:10 pm photograph with the eight measured shadow tips plotted as coloured dots along one date line, each joined through the gnomon tip to an arrow pointing back toward the sun and labelled with time, elevation and bearing" style="width:856px;height:660px">
+<div class="col" style="width:752px">
+<p class="lead">Each dot is a measured shadow tip. The line from a dot through the gnomon tip points back at the sun.</p>
+<p class="body">The dots follow one date line across the bowl. The arrows swing from south-east to west as the day goes on.</p>
+<p class="note">Heights and bearings take the dial as level and facing true north. The photographer shows that set-up on camera; this analysis does not rely on it and tests it in steps 9 and 15.</p>
+<p class="note">Uncertainty on each dot: 0.8° to 1.2° in hour angle, 0.6° to 1.0° in declination.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Because every reading is a position on the same bowl, all eight can be drawn on one photograph. The dots are where the shadow tip was at each time. A straight line from each dot through the gnomon tip is the direction to the sun at that moment.</p>
+</article>
+<article class="s" id="skypath">
+<p class="num"><a href="#skypath">Slide 9 of 25</a></p>
+<div class="frame"><div class="slide alt">
+<p class="eyebrow">Step 7 · From shadow to sun direction</p>
+<h2>Reverse each ray to place the sun in the sky</h2>
+<div class="row">
+<img class="fig" src="img/f6_skypath.png" alt="Chart of the sun’s measured height above the horizon against its compass bearing for the eight photographs, rising to 60 degrees due south at 1:10 pm and falling to 15 degrees at bearing 266 by 6:09 pm, with a faint blue band showing the standard almanac path for comparison" style="width:860px;height:544px">
+<div class="col" style="width:708px;gap:20px">
+<table class="t">
+<tr><th>Time (CDT)</th><th>Above horizon*</th><th>Bearing*</th></tr>
+<tr><td>11:09:53</td><td>51.0°</td><td>129.7°</td></tr>
+<tr><td>12:09:59</td><td>57.4°</td><td>151.0°</td></tr>
+<tr><td>1:10:03</td><td>60.3°</td><td>180.4°</td></tr>
+<tr><td>2:08:52</td><td>57.8°</td><td>208.0°</td></tr>
+<tr><td>3:08:52</td><td>49.9°</td><td>231.4°</td></tr>
+<tr><td>4:11:13</td><td>39.4°</td><td>246.0°</td></tr>
+<tr><td>5:09:26</td><td>27.8°</td><td>256.9°</td></tr>
+<tr><td>6:08:45</td><td>14.9°</td><td>265.7°</td></tr>
+</table>
+</div>
+</div>
+<p class="note" style="margin-top:20px">* With the dial taken as level and facing true north; tested in steps 9 and 15. Uncertainty ±1.2° to ±1.5° in height, ±1.3° to ±2.1° in bearing; bars are twice that. Blue band, diamonds: standard almanac calculation, for comparison purposes only. No reading was selected or altered using it.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Turning each ray around gives the sun’s height above the horizon and its compass bearing. This uses only the dial’s own thirty five degree tilt. The dashed curve is a circle around the dial’s axis at the average declination; the points sit on it. The faint blue band is there for comparison purposes only: it is where the standard almanac calculation puts the sun for a site near here. We are explicitly not trying to prove a globe at this stage, and no reading was chosen or adjusted using it.</p>
+</article>
+<article class="s" id="rate">
+<p class="num"><a href="#rate">Slide 10 of 25</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Step 8 · What the dial shows by itself</p>
+<h2>A steady 15° per hour across the dial’s own hour lines</h2>
+<div class="row">
+<img class="fig" src="img/f7_rate.png" alt="Hour angle read from the dial against clock time: eight points on a straight line of slope 15.0 degrees per hour, with residuals under one degree" style="width:930px;height:600px">
+<div class="col" style="width:678px">
+<div class="card">
+<p class="big">15.0°</p>
+<p class="body">per hour (±0.1°), fitted to the eight readings. Scatter about the line: 0.4°.</p>
+</div>
+<div class="card">
+<p class="big">5.8°</p>
+<p class="body">mean declination: the shadow stays on one date line, within about a degree.</p>
+</div>
+</div>
+</div>
+<p class="note" style="margin-top:20px">These readings are in the dial’s own coordinates: no site, almanac or earth shape enters them. For comparison, the almanac declination is 6.3°.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Before bringing in any model of the earth, look at what the readings say on their own. Plotted against clock time, the hour angle is a straight line at fifteen degrees per hour, and the declination stays put, about half a degree below the almanac value. That offset is systematic, and the half-degree allowance in the budget covers it. The sun’s direction is turning at a uniform rate about one fixed axis.</p>
+</article>
+<article class="s" id="north">
+<p class="num"><a href="#north">Slide 11 of 25</a></p>
+<div class="frame"><div class="slide alt">
+<p class="eyebrow">Step 9 · Which way was the dial pointing?</p>
+<h2>The 1:10 pm frame is consistent with a dial facing north</h2>
+<p class="lead" style="width:1500px">When the sun’s ground point crosses the observer’s longitude, the sun is due south. A globe and this flat map agree on that.</p>
+<div class="row" style="gap:28px;margin-top:28px;align-items:stretch">
+<div class="card" style="width:536px">
+<p class="big">1:10:03</p>
+<p class="body">The photo’s time. The almanac formulas put the sun’s ground point close to 92° W then.</p>
+</div>
+<div class="card" style="width:536px">
+<p class="big">−0.1°</p>
+<p class="body">Hour angle expected at that moment for the round site, give or take 0.5° for the widened position.</p>
+</div>
+<div class="card" style="width:536px">
+<p class="big">+0.2°</p>
+<p class="body">Hour angle the dial read at that moment, give or take 0.8°.</p>
+</div>
+</div>
+<p class="body" style="margin-top:28px;width:1500px">At that time of day 1° of hour angle is 2° of bearing, so this fixes north to about 2°. Both models use that orientation; step 15 then lets the dial point anywhere.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> A fair comparison needs the same dial orientation for both models. On this flat map the meridians are straight lines from the pole, so due south means the same thing on both. Both put the sun due south when its ground point is on the observer’s longitude, and the 1:10 frame agrees with a dial facing north to about two degrees. That depends on roughly where the site is, so later we remove the assumption completely and let the flat map choose any orientation it likes.</p>
+</article>
+<article class="s" id="flatrule">
+<p class="num"><a href="#flatrule">Slide 12 of 25</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Step 10 · The flat-map prediction</p>
+<h2>On a flat map, the ground point sets the bearing</h2>
+<div class="row">
+<img class="fig" src="img/f8_flatmap.png" alt="Flat map centred on the north pole, with the observer in Arkansas and straight lines to the sun’s ground point at each of the eight photo times, sweeping from south-east through south to north-west" style="width:836px;height:620px">
+<div class="col" style="width:772px">
+<p class="lead">Draw a line on the map from the observer to the point the sun is above. That line is the bearing.</p>
+<p class="body">Raising or lowering the sun moves it straight up and down above that point. It changes how high the sun looks. It cannot change the bearing.</p>
+<p class="body">The ground point is an observable: the place where a vertical pole casts no shadow at that moment. The flat model tested puts its sun above that same point. Its position is taken from the NOAA formulas.</p>
+<p class="note">Band used: ±1.3° to ±2.5°, covering a deliberately widened site position (±0.5°), a minute of timing and 1° of dial alignment.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Now the flat model. Put the observer and the sun’s ground point on the north-pole-centred map. The bearing to the sun is the bearing of the line between them. The sun’s height is free, but it only slides the sun up and down above that point. So the model predicts a bearing for each photo, whatever the height.</p>
+</article>
+<article class="s" id="flatsky">
+<p class="num"><a href="#flatsky">Slide 13 of 25</a></p>
+<div class="frame"><div class="slide alt">
+<p class="eyebrow">Step 11 · Where a flat-map sun would have to be</p>
+<h2>Each strip is where a flat-map sun must be</h2>
+<div class="row">
+<img class="fig" src="img/f9_flatsky.png" alt="Sky chart with eight vertical coloured strips marking the flat-map bearing at each photo time and eight dots marking the measured sun; only the 1:10 pm dot lies in its strip, the others are 11 to 26 degrees away" style="width:1012px;height:610px">
+<div class="col" style="width:596px">
+<p class="body"><b>Strips:</b> every height a flat-map sun could have at each photo time. <b>Dots:</b> the direction read from the dial.</p>
+<p class="lead">Each dot should sit in the strip of its own colour. Only the 1:10 pm dot does.</p>
+<p class="body">The other seven miss by 11° to 26°. Arrows join each dot to its own strip.</p>
+<p class="note">Crosses: a flat-map sun at a fixed 5,000 km, a commonly quoted height.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Here is the test. Each coloured strip covers every height the flat-map sun could have at one photo time. The dot of the same colour is where the dial reading puts the sun. At 1:10 pm they agree; both models predict due south then. Every other dot is eleven to twenty six degrees away from its strip.</p>
+</article>
+<article class="s" id="flatphoto">
+<p class="num"><a href="#flatphoto">Slide 14 of 25</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Step 12 · The same test on the dial itself</p>
+<h2>Where the flat map puts each shadow, and where it fell</h2>
+<div class="row">
+<img class="fig" src="img/f10_flatbands.jpg" alt="The 1:10 pm photograph with eight coloured wedges showing where the shadow tip could fall under a flat-map sun at any height, and eight dots showing where it was measured; white arcs mark misses of 11, 11, 15, 17, 20, 23 and 26 degrees" style="width:910px;height:640px">
+<div class="col" style="width:698px">
+<p class="body"><b>Wedges:</b> every place the shadow tip could land if the sun were above its flat-map ground point, at any height. <b>Dots:</b> where it landed.</p>
+<p class="lead">The 1:10 pm dot is inside its wedge. The rest are 11° to 26° away, on a dial whose hour lines are 15° apart.</p>
+<p class="note">Each wedge is twice the uncertainty wide on either side. White arcs show the size of each miss.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> The same comparison drawn on the dial. A wedge is everywhere the shadow tip could fall if the sun were above its flat-map ground point, at any height at all. The dot of the same colour is where the shadow fell. By 6:09 pm the shadow is 26° of bearing from where the flat map needs it.</p>
+</article>
+<article class="s" id="numbers">
+<p class="num"><a href="#numbers">Slide 15 of 25</a></p>
+<div class="frame"><div class="slide alt">
+<p class="eyebrow">Step 13 · The numbers</p>
+<h2>Bearing difference, predicted minus measured</h2>
+<div class="row">
+<img class="fig" src="img/f11_gap.png" alt="Bar chart of predicted minus measured bearing for each photo: flat-map errors of −17, −11, −1, +11, +15, +20, +23 and +26 degrees, globe errors all one degree or less" style="width:896px;height:540px">
+<div class="col" style="width:712px">
+<div class="card">
+<p class="big">17.4°</p>
+<p class="body">Flat map: RMS bearing difference. Largest 26.4°, at 6:09 pm.</p>
+</div>
+<div class="card">
+<p class="big cool">0.6°</p>
+<p class="body">Almanac (globe) calculation, for comparison: same site, times, orientation. Largest 1.0°.</p>
+</div>
+</div>
+</div>
+<p class="body" style="margin-top:28px">Rotating the dial does not rescue the flat map: its differences change sign either side of 1:10 pm. The best single rotation is 8.3° and still leaves 15.3°. Step 15 gives it more freedom.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> In numbers. The flat map’s bearing is wrong by seventeen degrees RMS and twenty six at worst, against an uncertainty of about two. The globe prediction for the same place and times is within a degree throughout. And you cannot fix the flat map by saying the dial was turned: the differences have opposite signs before and after 1:10.</p>
+</article>
+<article class="s" id="height">
+<p class="num"><a href="#height">Slide 16 of 25</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Step 14 · Can a changing height rescue it?</p>
+<h2>Changing the height cannot change the bearing</h2>
+<img class="fig" src="img/f12_height.png" alt="Left: a flat map seen at an angle, with the dial at one corner of a vertical wall that stands over the line from the dial to the map point under the sun. Four suns at 2,600, 4,000, 5,000 and 6,000 km sit on a pole above that point; their sightlines rise 15, 22, 27 and 32 degrees but all lie in the wall, bearing 292 degrees. The measured sun direction, 15 degrees up at bearing 266 degrees, points well outside the wall. Right: the same scene from above, where the four suns are a single dot at bearing 292 degrees and the measured direction is 26 degrees away" style="width:1500px;height:532px">
+<p class="body" style="margin-top:24px">Raise or lower the sun and it slides along a pole above one point on the map: higher or lower, never left or right. At 2,600 km it matches the measured 15° elevation and is still 26° off in bearing.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> This is the key point. On a flat map the sun sits above a known point on the ground. Changing its height moves it up and down a pole over that point. From the dial, every one of those suns is in the same compass direction; only the angle above the horizon changes. Seen from above they are one dot. The 6:09 photo puts the sun 26 degrees to the left of that dot, and no height can move it there. The same is true of every other frame.</p>
+</article>
+<article class="s" id="heightcost">
+<p class="num"><a href="#heightcost">Slide 17 of 25</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Step 14, continued · What height would it take?</p>
+<h2>And the height that fits is not one height</h2>
+<div class="row">
+<table class="t nw" style="width:860px">
+<tr><th>Time</th><th>Flat-map ground distance</th><th>Height needed</th></tr>
+<tr><td>11:10</td><td>5,100 km</td><td>6,200 km</td></tr>
+<tr><td>12:10</td><td>3,800 km</td><td>5,900 km</td></tr>
+<tr><td>1:10</td><td>3,200 km</td><td>5,600 km</td></tr>
+<tr><td>2:09</td><td>3,700 km</td><td>5,900 km</td></tr>
+<tr><td>3:09</td><td>5,000 km</td><td>5,900 km</td></tr>
+<tr><td>4:11</td><td>6,600 km</td><td>5,400 km</td></tr>
+<tr><td>5:09</td><td>8,200 km</td><td>4,300 km</td></tr>
+<tr><td>6:09</td><td>9,700 km</td><td>2,600 km</td></tr>
+</table>
+<div class="col" style="width:748px">
+<p class="lead">To match the measured elevations, the flat-map sun would have to fall from about 6,000 km to about 2,600 km during the afternoon.</p>
+<p class="body">Even granting that, every bearing is unchanged: seven of the eight are still 11° to 26° off.</p>
+<p class="note">Height needed = ground distance × tan(measured elevation), rounded to 100 km.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Suppose we let the height vary anyway. To match how high the sun looked, it would have to drop to less than half its height by evening. And that buys nothing for the bearing, which is where the model fails.</p>
+</article>
+<article class="s" id="freedom">
+<p class="num"><a href="#freedom">Slide 18 of 25</a></p>
+<div class="frame"><div class="slide alt">
+<p class="eyebrow">Step 15 · What if the set-up was off?</p>
+<h2>Give the flat map every freedom</h2>
+<div class="row">
+<table class="t nw" style="width:1000px">
+<tr><th>Freedom given to the flat map</th><th>Best RMS bearing difference</th></tr>
+<tr><td>None: dial level and facing north</td><td>17.4°</td></tr>
+<tr><td>Dial turned by any amount</td><td>15.3°</td></tr>
+<tr><td>Any site in Arkansas, dial turned freely</td><td>about 13°</td></tr>
+<tr><td>Dial tilted up to 5°, turned freely</td><td>11.7°</td></tr>
+<tr><td>Arkansas site + 5° tilt + clock ±2 min, turned freely</td><td>9.4°</td></tr>
+<tr><td>Clock wrong by an hour, dial turned freely</td><td>9.0°</td></tr>
+<tr><td>Any orientation at all (needs a 14° tilt)</td><td>6.6°</td></tr>
+<tr><td>Any site on the whole map, dial turned freely</td><td>3.1°</td></tr>
+</table>
+<div class="col" style="width:608px">
+<div class="card">
+<p class="big cool">0.6°</p>
+<p class="body">Almanac (globe) calculation, no freedoms. Comparison only.</p>
+</div>
+<p class="body">Every row after the first also lets the dial turn freely. The combined row still leaves four photos more than three times the uncertainty out. The last row puts the dial in eastern Canada, near 49° N.</p>
+<p class="note">Rows below 13° need a tilt, clock error or site the photos do not support. Only bearings are scored, which favours the flat map.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Suppose the set-up was wrong in whatever way helps the flat map most. Turn the dial: fifteen degrees of error remain. Put it anywhere in Arkansas: thirteen. Tilt it five degrees: nearly twelve. All of those at once, with the clock two minutes out: still over nine. Let the clock be a full hour out: nine. Any orientation whatsoever, which needs a fourteen degree tilt that would be obvious in the photos: still over six. The only way to get close is to move the dial to Canada. The globe needs none of this.</p>
+</article>
+<article class="s" id="verdict">
+<p class="num"><a href="#verdict">Slide 19 of 25</a></p>
+<div class="frame"><div class="slide accent center">
+<p class="eyebrow">The answer</p>
+<h1>Yes, for the flat map tested.</h1>
+<p class="lead" style="margin-top:48px;width:1500px">Seven of the eight shadows fall 11° to 26° from where a sun above its flat-map ground point would put them, at any height. That is 3.6 to 14 times the combined uncertainty.</p>
+<p class="lead" style="margin-top:28px;width:1500px">The eighth is 1:10 pm, where both models predict the same thing. A free rotation, a 5° tilt, any site in Arkansas, or all three together, still leave the flat map 9° or more out.</p>
+<p class="note" style="margin-top:28px">Times the uncertainty = |predicted − measured| ÷ √(measurement uncertainty² + prediction uncertainty²).</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> So, does this result preclude a flat earth? For the model tested, yes. A sun above its ground point on the north-pole-centred map, at any height, cannot produce these shadows. Seven of the eight are off by more than three and a half times the uncertainty. The only match is 1:10 pm, which cannot tell the models apart.</p>
+</article>
+<article class="s" id="limits">
+<p class="num"><a href="#limits">Slide 20 of 25</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">What this does not show</p>
+<h2>The limits of this result</h2>
+<div class="row" style="gap:28px;align-items:stretch">
+<div class="card" style="width:818px">
+<h3>One site, deliberately blurred</h3>
+<p class="body">The data would support a tighter position. For the photographer’s privacy we use a round one, 35.0° N, 92° W, with ±0.5° carried as uncertainty. Step 15 shows it does not matter.</p>
+</div>
+<div class="card" style="width:818px">
+<h3>Set-up worked out from the photos</h3>
+<p class="body">The photographer recorded the levelling and alignment on camera. This analysis did not use that record. It checks north from the 1:10 pm frame and allows 1° for the rest.</p>
+</div>
+</div>
+<div class="row" style="gap:28px;margin-top:28px;align-items:stretch">
+<div class="card" style="width:818px">
+<h3>One flat model</h3>
+<p class="body">The test covers the north-pole-centred map with normal physics applying. Ordinary refraction is part of that: under 0.1° here, and vertical. A different map, or new physics, is a different claim.</p>
+</div>
+<div class="card" style="width:818px">
+<h3>Baby steps</h3>
+<p class="body">This answers one question: does this test rule out a flat earth? Whether it proves a globe is a larger question, left for later analysis. The 0.6° globe fit is a consistency check only.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> What the result does not show. It is one site on one day, and we have deliberately blurred the location: the data would allow a tighter position, and we widened the range on purpose and counted it as uncertainty. The photographer did record the set-up on camera, but we did not lean on that: the orientation is worked back from the photos, with an allowance. It tests one specific flat model with normal physics applying. And this is baby steps: the question here is whether this test rules out a flat earth, not whether it proves a globe. That is for later analysis.</p>
+</article>
+<article class="s" id="method">
+<p class="num"><a href="#method">Slide 21 of 25</a></p>
+<div class="frame"><div class="slide alt">
+<p class="eyebrow">Check the work</p>
+<h2>Inputs, method and assumptions</h2>
+<div class="row" style="gap:28px;align-items:stretch">
+<div class="card" style="width:536px">
+<h3>Inputs</h3>
+<p class="note">Eight photographs from the Helping Flat Earthers document “4/5/2026 Scaphe Sundial”.</p>
+<p class="note">Dial geometry from “Scaphe-Complete-35L.stl” in the same site’s 3D Printable Models folder.</p>
+<p class="note">Times from the photo file names.</p>
+</div>
+<div class="card" style="width:536px">
+<h3>Method</h3>
+<p class="note">1. Mark a few grid crossings by hand, then detect the engraved grooves.</p>
+<p class="note">2. Fit the camera position so the model’s lines land on them.</p>
+<p class="note">3. Mark the shadow tip by hand, trace its pixel to the bowl and read the grid.</p>
+<p class="note">4. Convert to height and bearing with the dial’s 35° tilt.</p>
+</div>
+<div class="card" style="width:536px">
+<h3>Assumptions</h3>
+<p class="note">Lens 23 mm equivalent, as the phone reports. Site: 35.0° N, 92° W, ±0.5°, rounded on purpose.</p>
+<p class="note">Sun’s ground point from the NOAA solar position formulas.</p>
+<p class="note">Flat map: azimuthal equidistant, centred on the north pole. Normal physics.</p>
+<p class="note">Shadow tip located to 1.5 to 5 pixels.</p>
+</div>
+</div>
+<p class="foot">Working images were 1080-pixel screenshots covering about half of each frame. The original files would tighten every number here.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Everything needed to repeat this. The inputs are public. The method is four steps, and each can be checked against the overlays shown earlier. The assumptions are listed so anyone can change one and see what moves.</p>
+</article>
+<article class="s" id="picks">
+<p class="num"><a href="#picks">Slide 22 of 25</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Check the work · Hand-marked points</p>
+<h2>The points marked by hand</h2>
+<div class="row">
+<table class="t nw" style="width:1000px">
+<tr><th>Photo</th><th>Shadow tip (x, y)</th><th>Allowed</th><th>Gnomon tip (x, y)</th></tr>
+<tr><td>11:09:53</td><td>424.0, 463.3</td><td>±5 px</td><td>530.3, 469.3</td></tr>
+<tr><td>12:09:59</td><td>507.3, 208.1</td><td>±2 px</td><td>563.9, 235.6</td></tr>
+<tr><td>1:10:03</td><td>540.5, 629.5</td><td>±1.5 px</td><td>541.0, 462.0</td></tr>
+<tr><td>2:08:52</td><td>461.5, 400.0</td><td>±2 px</td><td>535.0, 360.0</td></tr>
+<tr><td>3:08:52</td><td>456.0, 506.7</td><td>±2 px</td><td>352.7, 513.3</td></tr>
+<tr><td>4:11:13</td><td>353.3, 378.3</td><td>±2.5 px</td><td>548.3, 339.3</td></tr>
+<tr><td>5:09:26</td><td>405.5, 445.5</td><td>±3 px</td><td>783.0, 492.5</td></tr>
+<tr><td>6:08:45</td><td>402.3, 286.0</td><td>±4 px</td><td>647.0, 480.0</td></tr>
+</table>
+<div class="col" style="width:608px">
+<p class="body">Pixel positions in the 1080-pixel working images, origin at top left. The final fit uses these and the detected grooves, nothing else.</p>
+<p class="body">The 11:10 and 6:09 shadows fade out with no sharp end, so they carry the widest allowance.</p>
+<p class="note">Not listed: seed points used only to start the camera search (one on the gnomon’s foot per photo, a few grid crossings on three photos).</p>
+<p class="note">A 5 px error in a shadow tip moves the hour angle by at most 1°. The flat-map misses are 11° to 26°.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Two things marked by eye in each photo enter the result: the end of the shadow and the tip of the gnomon. Here are the coordinates, so anyone can move them and see what changes. The largest allowance, five pixels, is worth about one degree. The effect being tested is eleven to twenty six.</p>
+</article>
+<article class="s" id="rimshift">
+<p class="num"><a href="#rimshift">Slide 23 of 25</a></p>
+<div class="frame"><div class="slide alt">
+<p class="eyebrow">Check the work · Which hour line is which?</p>
+<h2>The check that carries the result</h2>
+<div class="row">
+<img class="fig" src="img/f14_rim3.jpg" alt="Six panels. Top row: the 11:10, 3:09 and 4:11 photographs with the model grid in blue and the model rim in orange lying on the bowl’s physical edge. Bottom row: the same photographs with the grid shifted by one, one and two hour lines; the orange rim now cuts across the bowl and misses the edge" style="width:990px;height:619px">
+<div class="col" style="width:618px">
+<p class="lead">Hour lines look alike. On three photos, a grid shifted by one or two lines would make the flat map fit.</p>
+<p class="body"><b>Top:</b> the labelling used. The model’s rim (orange) lies on the bowl’s real edge. <b>Bottom:</b> the shift the flat map would need. The rim misses the edge.</p>
+<p class="note">This uses only the bowl’s edge in the photo. No sun position, site or clock is involved.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> This is the check the whole result leans on, so here it is in full. The engraved hour lines are identical, and being one line out is fifteen degrees. On three photos, eleven ten, three oh nine and four eleven, shifting the grid by one or two lines would make the flat map fit. But the grid is tied to the bowl, and the bowl has an edge. Shift the grid and the model’s edge no longer lies on the real one. Nothing about the sun goes into this.</p>
+</article>
+<article class="s" id="rimscores">
+<p class="num"><a href="#rimscores">Slide 24 of 25</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Check the work · Rim score, all eight photos</p>
+<h2>The same check as a number</h2>
+<div class="row">
+<table class="t nw" style="width:860px">
+<tr><th>Photo</th><th>Labelling used</th><th>Best shifted grid</th></tr>
+<tr><td>11:10</td><td>0.99</td><td>0.36</td></tr>
+<tr><td>12:10</td><td>0.55</td><td>0.30</td></tr>
+<tr><td>1:10</td><td>1.00</td><td>0.53</td></tr>
+<tr><td>2:09</td><td>0.99</td><td>0.39</td></tr>
+<tr><td>3:09</td><td>0.39</td><td>0.20</td></tr>
+<tr><td>4:11</td><td>0.91</td><td>0.15</td></tr>
+<tr><td>5:09</td><td>0.58</td><td>0.15</td></tr>
+<tr><td>6:09</td><td>0.17</td><td>0.17</td></tr>
+</table>
+<div class="col" style="width:748px">
+<p class="body">Rim score: the share of the model’s rim that lands within 2.5 px of an edge in the photo. Each photo is scored for the labelling used and for grids shifted one or two lines either way.</p>
+<p class="body">The labelling used scores highest on seven photos. At 6:09 the scores tie; there the model rim sits a median 4.6 px from an edge, against 9.8 px or more when shifted. The next slide shows it.</p>
+<p class="note">Scores recomputed in an independent review pass, from the photos and the dial model only.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> The same rim check as a number, for every photo. The labelling we used wins clearly on most, by a smaller margin on twelve ten, three oh nine and five oh nine, and ties at six oh nine, where the rim is washed out. That one is settled by looking, on the next slide.</p>
+</article>
+<article class="s" id="rim">
+<p class="num"><a href="#rim">Slide 25 of 25</a></p>
+<div class="frame"><div class="slide alt">
+<p class="eyebrow">Check the work · The 6:09 pm photo</p>
+<h2>Where the score ties, the overlay decides</h2>
+<img class="fig" src="img/f13_rim.jpg" alt="The 6:09 pm photograph three times, with the model grid in blue and the model rim in orange. In the centre panel, with the labelling used, the orange rim lies on the bowl’s physical edge. In the left and right panels the grid is shifted by one hour line and the rim misses the edge by a full cell" style="width:1420px;height:478px">
+<p class="body" style="margin-top:24px">At 6:09 pm the rim is overexposed and the automatic score ties. Drawn out, only the labelling used puts the model’s rim on the bowl’s real edge. No shift of this photo would help the flat map anyway: it stays 9° or more out.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> A fair worry: the hour lines all look alike, and being one line out is fifteen degrees, the size of the effect. The rim answers it. Only one labelling puts the model’s rim on the real edge of the bowl. This check uses nothing but the plastic; no sun position is involved.</p>
+</article>
+<footer>Published 4 December 2026 &middot; <a href="/">funwithscience.net</a> &middot; <a href="https://github.com/funwithscience-org">github.com/funwithscience-org</a></footer>
+</div>
+<script>
+(function(){function fit(){document.querySelectorAll('.frame').forEach(function(f){f.style.setProperty('--k',f.clientWidth/1920);});}
+fit();window.addEventListener('resize',fit);})();
+</script>
+</body>
+</html>
