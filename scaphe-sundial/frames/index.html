@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scaphe sundial: frames from the raw video files | Fun With Science</title>
+<link rel="canonical" href="https://funwithscience.net/scaphe-sundial/frames/">
+<style>body{background:#0A1320;color:#F3EFE6;font-family:Inter,Arial,sans-serif;line-height:1.55;margin:0}.w{max-width:900px;margin:0 auto;padding:2.5rem 1.25rem 4rem}a{color:#58B4E5}table{border-collapse:collapse;width:100%;margin:1.2rem 0}th,td{text-align:left;padding:.5rem .8rem .5rem 0;border-bottom:1px solid #2A3F5C}th{color:#F5A524}p{color:#B9C6D6}code{color:#F3EFE6}</style></head>
+<body><div class="w">
+<p><a href="../">&larr; Does the scaphe sundial result preclude a flat earth?</a></p>
+<h1>Frames from the raw video files</h1>
+<p>These are the four video frames measured on slides 49 to 51. Each is one unaltered frame, 1080 &times; 1920 pixels, saved as PNG from a raw <code>.mp4</code> in the photographer&rsquo;s public folder. Times are Central, 5 April 2026, from each file&rsquo;s own metadata (end time minus length).</p>
+<table>
+<tr><th>Frame</th><th>Source video</th><th>Position</th><th>Clock time</th></tr>
+<tr><td><a href="20260405_130820_frame2790_93.2s.png">Download</a></td><td>20260405_130820.mp4</td><td>93.2 s, frame 2790</td><td>1:09:54 pm</td></tr>
+<tr><td><a href="20260405_140809_frame0632_21.2s.png">Download</a></td><td>20260405_140809.mp4</td><td>21.2 s, frame 632</td><td>2:08:32 pm</td></tr>
+<tr><td><a href="20260405_170929_frame0126_4.2s.png">Download</a></td><td>20260405_170929.mp4</td><td>4.2 s, frame 126</td><td>5:09:35 pm</td></tr>
+<tr><td><a href="20260405_180901_frame0120_4.0s.png">Download</a></td><td>20260405_180901.mp4</td><td>4.0 s, frame 120</td><td>6:09:06 pm</td></tr>
+</table>
+<p>To make them yourself, take the video from the photographer&rsquo;s site, <a href="https://sites.google.com/view/helpingflatearthers">Helping Flat Earthers</a>, and extract the frame, counting from zero. With ffmpeg: <code>ffmpeg -i 20260405_130820.mp4 -vf "select=eq(n\,2790)" -frames:v 1 out.png</code></p>
+</div></body></html>
