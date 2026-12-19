@@ -1,0 +1,277 @@
+{
+ "site": "35.0 N, 92.0 W",
+ "dial": "119.5 mm bowl, axis tilt 35 deg",
+ "planar_rule": "sun over its subsolar point on the north-centred flat map, any height",
+ "predictions": [
+  {
+   "date": "2026-12-19",
+   "time_CST": "08:00",
+   "dial_hour_deg": -61.3,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 125.7,
+   "almanac_elevation": 7.7,
+   "flat_map_bearing": 89.7,
+   "difference": 36.0
+  },
+  {
+   "date": "2026-12-19",
+   "time_CST": "09:00",
+   "dial_hour_deg": -46.3,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 136.1,
+   "almanac_elevation": 16.9,
+   "flat_map_bearing": 105.9,
+   "difference": 30.2
+  },
+  {
+   "date": "2026-12-19",
+   "time_CST": "10:00",
+   "dial_hour_deg": -31.3,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 148.4,
+   "almanac_elevation": 24.5,
+   "flat_map_bearing": 125.4,
+   "difference": 23.0
+  },
+  {
+   "date": "2026-12-19",
+   "time_CST": "11:00",
+   "dial_hour_deg": -16.3,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 162.8,
+   "almanac_elevation": 29.6,
+   "flat_map_bearing": 149.4,
+   "difference": 13.4
+  },
+  {
+   "date": "2026-12-19",
+   "time_CST": "12:00",
+   "dial_hour_deg": -1.3,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 178.6,
+   "almanac_elevation": 31.6,
+   "flat_map_bearing": 177.5,
+   "difference": 1.1
+  },
+  {
+   "date": "2026-12-19",
+   "time_CST": "13:00",
+   "dial_hour_deg": 13.7,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 194.5,
+   "almanac_elevation": 30.2,
+   "flat_map_bearing": 205.9,
+   "difference": -11.4
+  },
+  {
+   "date": "2026-12-19",
+   "time_CST": "14:00",
+   "dial_hour_deg": 28.7,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 209.2,
+   "almanac_elevation": 25.6,
+   "flat_map_bearing": 230.7,
+   "difference": -21.5
+  },
+  {
+   "date": "2026-12-19",
+   "time_CST": "15:00",
+   "dial_hour_deg": 43.7,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 221.9,
+   "almanac_elevation": 18.4,
+   "flat_map_bearing": 251.0,
+   "difference": -29.1
+  },
+  {
+   "date": "2026-12-19",
+   "time_CST": "16:00",
+   "dial_hour_deg": 58.7,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 232.6,
+   "almanac_elevation": 9.4,
+   "flat_map_bearing": 267.7,
+   "difference": -35.1
+  },
+  {
+   "date": "2026-12-20",
+   "time_CST": "08:00",
+   "dial_hour_deg": -61.4,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 125.6,
+   "almanac_elevation": 7.6,
+   "flat_map_bearing": 89.6,
+   "difference": 36.0
+  },
+  {
+   "date": "2026-12-20",
+   "time_CST": "09:00",
+   "dial_hour_deg": -46.4,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 136.0,
+   "almanac_elevation": 16.9,
+   "flat_map_bearing": 105.8,
+   "difference": 30.2
+  },
+  {
+   "date": "2026-12-20",
+   "time_CST": "10:00",
+   "dial_hour_deg": -31.4,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 148.3,
+   "almanac_elevation": 24.4,
+   "flat_map_bearing": 125.3,
+   "difference": 23.1
+  },
+  {
+   "date": "2026-12-20",
+   "time_CST": "11:00",
+   "dial_hour_deg": -16.4,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 162.7,
+   "almanac_elevation": 29.5,
+   "flat_map_bearing": 149.2,
+   "difference": 13.5
+  },
+  {
+   "date": "2026-12-20",
+   "time_CST": "12:00",
+   "dial_hour_deg": -1.4,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 178.5,
+   "almanac_elevation": 31.6,
+   "flat_map_bearing": 177.2,
+   "difference": 1.2
+  },
+  {
+   "date": "2026-12-20",
+   "time_CST": "13:00",
+   "dial_hour_deg": 13.6,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 194.4,
+   "almanac_elevation": 30.2,
+   "flat_map_bearing": 205.7,
+   "difference": -11.3
+  },
+  {
+   "date": "2026-12-20",
+   "time_CST": "14:00",
+   "dial_hour_deg": 28.6,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 209.1,
+   "almanac_elevation": 25.6,
+   "flat_map_bearing": 230.6,
+   "difference": -21.4
+  },
+  {
+   "date": "2026-12-20",
+   "time_CST": "15:00",
+   "dial_hour_deg": 43.6,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 221.8,
+   "almanac_elevation": 18.5,
+   "flat_map_bearing": 250.8,
+   "difference": -29.0
+  },
+  {
+   "date": "2026-12-20",
+   "time_CST": "16:00",
+   "dial_hour_deg": 58.6,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 232.5,
+   "almanac_elevation": 9.4,
+   "flat_map_bearing": 267.5,
+   "difference": -35.0
+  },
+  {
+   "date": "2026-12-21",
+   "time_CST": "08:00",
+   "dial_hour_deg": -61.5,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 125.6,
+   "almanac_elevation": 7.5,
+   "flat_map_bearing": 89.5,
+   "difference": 36.1
+  },
+  {
+   "date": "2026-12-21",
+   "time_CST": "09:00",
+   "dial_hour_deg": -46.5,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 135.9,
+   "almanac_elevation": 16.8,
+   "flat_map_bearing": 105.6,
+   "difference": 30.3
+  },
+  {
+   "date": "2026-12-21",
+   "time_CST": "10:00",
+   "dial_hour_deg": -31.5,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 148.2,
+   "almanac_elevation": 24.4,
+   "flat_map_bearing": 125.1,
+   "difference": 23.1
+  },
+  {
+   "date": "2026-12-21",
+   "time_CST": "11:00",
+   "dial_hour_deg": -16.5,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 162.5,
+   "almanac_elevation": 29.5,
+   "flat_map_bearing": 149.0,
+   "difference": 13.5
+  },
+  {
+   "date": "2026-12-21",
+   "time_CST": "12:00",
+   "dial_hour_deg": -1.6,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 178.3,
+   "almanac_elevation": 31.5,
+   "flat_map_bearing": 177.0,
+   "difference": 1.3
+  },
+  {
+   "date": "2026-12-21",
+   "time_CST": "13:00",
+   "dial_hour_deg": 13.4,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 194.3,
+   "almanac_elevation": 30.2,
+   "flat_map_bearing": 205.5,
+   "difference": -11.2
+  },
+  {
+   "date": "2026-12-21",
+   "time_CST": "14:00",
+   "dial_hour_deg": 28.4,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 209.0,
+   "almanac_elevation": 25.6,
+   "flat_map_bearing": 230.4,
+   "difference": -21.4
+  },
+  {
+   "date": "2026-12-21",
+   "time_CST": "15:00",
+   "dial_hour_deg": 43.4,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 221.7,
+   "almanac_elevation": 18.5,
+   "flat_map_bearing": 250.7,
+   "difference": -29.0
+  },
+  {
+   "date": "2026-12-21",
+   "time_CST": "16:00",
+   "dial_hour_deg": 58.4,
+   "dial_date_deg": -23.4,
+   "almanac_bearing": 232.4,
+   "almanac_elevation": 9.5,
+   "flat_map_bearing": 267.4,
+   "difference": -35.0
+  }
+ ]
+}
