@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scaphe sundial: the December session. Draft for review | Fun With Science</title>
+<meta name="description" content="Draft slides for the photographer to review before publication.">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0}
+body{background:#0A1320;color:#F3EFE6;font-family:'Inter',Arial,sans-serif;line-height:1.55}
+.wrap{max-width:1100px;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+.top a,.narr a,.intro a,.toc a,footer a{color:#58B4E5}
+.top{font-size:.9rem;margin:0 0 1.5rem}
+.wrap>h1{font-family:'Space Grotesk',Arial,sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.1;margin:0 0 1rem}
+.intro{color:#B9C6D6;font-size:1.05rem;max-width:820px;margin:0 0 .8rem}
+.toc{columns:2;column-gap:2rem;font-size:.92rem;color:#8FA3BA;padding-left:1.4rem;margin:1.5rem 0 2.5rem}
+.toc li{margin:.15rem 0;break-inside:avoid}
+.s{margin:0 0 2.6rem}
+.num{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 .4rem}
+.num a{color:#8FA3BA;text-decoration:none}
+.frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:8px;border:1px solid #2A3F5C;background:#0E1A2B}
+.frame>.slide{position:absolute;left:0;top:0;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;transform-origin:0 0;transform:scale(var(--k,0.55))}
+.narr{color:#B9C6D6;font-size:.98rem;max-width:900px;margin:.8rem 0 0}
+.narr strong{color:#F5A524;font-weight:600}
+footer{border-top:1px solid #2A3F5C;margin-top:3rem;padding-top:1.2rem;font-size:.85rem;color:#8FA3BA}
+@media (max-width:640px){.toc{columns:1}}
+
+.slide {
+  background: #0E1A2B;
+  color: #F3EFE6;
+  font-family: 'Inter', Arial, sans-serif;
+  padding: 128px;
+  display: flex;
+  flex-direction: column;
+}
+.slide.alt { background: #16263D; }
+.slide.accent { background: #F5A524; color: #0E1A2B; }
+.slide.center { justify-content: center; }
+.slide .eyebrow {
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #F5A524;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+.slide.accent .eyebrow { color: #0E1A2B; }
+.slide h1 {
+  font-family: 'Space Grotesk', Arial, sans-serif;
+  font-size: 112px;
+  line-height: 1.03;
+  font-weight: 600;
+  margin: 0;
+}
+.slide h2 {
+  font-family: 'Space Grotesk', Arial, sans-serif;
+  font-size: 64px;
+  line-height: 1.08;
+  font-weight: 600;
+  margin: 0 0 40px;
+}
+.slide h3 {
+  font-family: 'Space Grotesk', Arial, sans-serif;
+  font-size: 36px;
+  line-height: 1.15;
+  font-weight: 600;
+  margin: 0 0 12px;
+  color: #F3EFE6;
+}
+.slide .body {
+  font-size: 30px;
+  line-height: 1.4;
+  color: #B9C6D6;
+  margin: 0;
+}
+.slide .lead {
+  font-size: 40px;
+  line-height: 1.3;
+  color: #F3EFE6;
+  margin: 0;
+}
+.slide.accent .lead { color: #0E1A2B; }
+.slide .note {
+  font-size: 24px;
+  line-height: 1.4;
+  color: #8FA3BA;
+  margin: 0;
+}
+.slide .card .note { color: #B9C6D6; font-size: 26px; }
+.slide .hi { color: #F5A524; font-weight: 600; }
+.slide .blue { color: #58B4E5; font-weight: 600; }
+.slide .row {
+  display: flex;
+  gap: 56px;
+  align-items: flex-start;
+}
+.slide .col {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.slide .fig {
+  object-fit: contain;
+  border-radius: 8px;
+}
+.slide .card {
+  background: #16263D;
+  border-radius: 12px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.slide.alt .card { background: #0E1A2B; }
+.slide .big {
+  font-family: 'Space Grotesk', Arial, sans-serif;
+  font-size: 96px;
+  line-height: 1;
+  font-weight: 600;
+  color: #F5A524;
+  margin: 0;
+}
+.slide .big.cool { color: #58B4E5; }
+.slide .t {
+  border-collapse: collapse;
+  font-size: 28px;
+  color: #F3EFE6;
+}
+.slide .t th {
+  font-weight: 600;
+  text-align: left;
+  color: #F5A524;
+  font-size: 24px;
+  padding: 8px 32px 8px 0;
+  border-bottom: 2px solid #2A3F5C;
+}
+.slide .t td {
+  padding: 8px 32px 8px 0;
+  border-bottom: 1px solid #2A3F5C;
+}
+.slide .foot {
+  position: absolute;
+  left: 128px;
+  bottom: 64px;
+  width: 1664px;
+  font-size: 24px;
+  color: #8FA3BA;
+  margin: 0;
+}
+.slide.accent .foot { color: #0E1A2B; }
+.slide .t th:first-child, .slide .t td:first-child, .slide .t.nw th, .slide .t.nw td { white-space: nowrap; }
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="top"><a href="../">&larr; The published deck</a></p>
+<h1>Scaphe sundial: the December session. Draft for review</h1>
+<p class="intro"><strong style="color:#F5A524">Draft, not published.</strong> This page is not linked from anywhere on the site. It holds the ten new slides (63 to 72 of the deck) that cover the photographs taken on 19 and 20 December 2026 and put them beside the April session. It is for the photographer, Helping Flat Earthers, to check before anything goes public. The first 62 slides are on the <a href="../">public page</a>; slide numbers in brackets refer to that deck.</p>
+<p class="intro"><strong style="color:#F4EFE6">What we would like checked.</strong></p>
+<ol class="intro" style="padding-left:1.4rem">
+<li>Anything about you, your site or your set-up that is wrong, or that you would rather not have published. The site appears only as 35&deg; N, 92&deg; W, rounded to the nearest degree.</li>
+<li>The dial. Was December&rsquo;s dial the same physical dial as April&rsquo;s, or a new print? The slides say only &ldquo;a sundial printed from the same file&rdquo;.</li>
+<li>The model file. The 35&deg; scaphe file reached your public folder on 4 December. Was April&rsquo;s dial printed from that same design? Anything that shows when the design was made, such as a slicer file or the CAD history, would let slide 71 say so.</li>
+<li>North and level. How was north set on each occasion: compass, noon shadow, or both? Slide 68 says a level and a compass.</li>
+<li>The readings. Are you content for the table on slide 66 to be published as it stands, with times to the minute?</li>
+</ol>
+<p class="intro">The comparison column called &ldquo;solar calculation&rdquo; is our own prediction, timestamped on the morning of the 19th. It is shown for comparison and plays no part in reading a shadow.</p>
+<ol class="toc">
+<li><a href="#sol1">The same dial design, photographed again in December</a></li>
+<li><a href="#sol2">The predictions were timestamped before most of the photographs</a></li>
+<li><a href="#sol3">Thirteen of fifteen tips were found without the prediction</a></li>
+<li><a href="#sol4">Fifteen readings against both rules</a></li>
+<li><a href="#sol5">Six checks on the December readings</a></li>
+<li><a href="#sol6">December alone rules out the flat map’s sun</a></li>
+<li><a href="#cmb1">Two sessions, eight months apart, give one answer</a></li>
+<li><a href="#cmb2">The flat map fails the same way in both seasons, and by more in winter</a></li>
+<li><a href="#cmb3">The printed dial has the shape in the model file, in both sessions</a></li>
+<li><a href="#cmb4">What the two sessions support, and what they still do not</a></li>
+</ol>
+<article class="s" id="sol1">
+<p class="num"><a href="#sol1">Draft slide 63 of 72</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">A second session · Winter solstice</p>
+<h2>The same dial design, photographed again in December</h2>
+<img class="fig" src="img/sol_strip.jpg" alt="Five photographs of the scaphe dial on 20 December at 9:05 am, 11:05 am, 1:04 pm, 3:05 pm and 4:04 pm, showing the pointer's shadow moving from left to right across the bowl" style="width:1664px;height:223px">
+<table class="t" style="width:1664px;font-size:25px;margin-top:22px">
+<tr><th style="width:330px">Recorded</th><th>19 and 20 December 2026, by the same photographer at the same site</th></tr>
+<tr><td>Photographs</td><td style="white-space:normal">15 of the shadow, 9 am to 4 pm, as original camera files. A different phone from April</td></tr>
+<tr><td>Videos</td><td style="white-space:normal">18 camera originals: 5 of the set-up, and 13 that each start 7 to 32 seconds after a shadow photograph</td></tr>
+<tr><td>Setup</td><td style="white-space:normal">Filmed: levels on the base in both directions, a compass with a string line, the dial clamped in a vise</td></tr>
+<tr><td>Dial</td><td style="white-space:normal">A sundial printed from the same file: 119.5 mm bowl, axis tilted 35°</td></tr>
+</table>
+<p class="note" style="margin-top:14px;width:1664px">This section looks at December by itself, as if April had not happened. The next section puts the two together.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Eight months after the April photographs, the same photographer set the same design of dial out again, at the same site, over the two days before the winter solstice. This time the upload is original camera files, from a different phone: fifteen photographs of the shadow between nine in the morning and four in the afternoon, and eighteen videos, one starting within half a minute of each photograph. He also filmed the setup: bubble levels on the base, a compass with a string line, and the dial clamped in a vise. This section looks at December by itself. The next one puts it beside April.</p>
+</article>
+<article class="s" id="sol2">
+<p class="num"><a href="#sol2">Draft slide 64 of 72</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">A second session · Predictions first</p>
+<h2>The predictions were timestamped before most of the photographs</h2>
+<table class="t" style="width:1664px;font-size:25px">
+<tr><th style="width:420px">The prediction file</th><th>What it holds</th></tr>
+<tr><td>Timestamped</td><td style="white-space:normal">OpenTimestamps, anchored in Bitcoin block 980820: 16:59 UTC on 19 December, 10:59 am at the site</td></tr>
+<tr><td>For each hour, both rules</td><td style="white-space:normal">Sun bearing with the sun over its subsolar point on the flat map; sun bearing and elevation from the standard solar calculation; where that puts the shadow on the dial’s hour and date lines</td></tr>
+<tr><td>Photographs after the stamp</td><td style="white-space:normal">12 of 15. The first, at 11:03 am, by only four minutes. Those at 9:03, 10:05 and 10:36 am on the 19th came before it</td></tr>
+<tr><td>What the stamp does not cover</td><td style="white-space:normal">The measuring method. How a shadow tip is located, and the error allowances, were settled afterwards</td></tr>
+</table>
+<p class="body" style="margin-top:24px;width:1664px;color:#F4EFE6">For twelve photographs, both sets of predicted numbers were fixed and timestamped before the shadow was photographed.</p>
+<p class="note" style="margin-top:12px;width:1664px">This is not a blind test. The file was written by the same analyst who then measured the photographs, knowing the April result. The prediction is ours, for comparison: it plays no part in reading a shadow (slide 65). Its solar formula agrees with an independent library (astropy) to 0.004°. File and proof: funwithscience.net/scaphe-sundial/predictions.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Before measuring anything, the predictions went into a file and the file was timestamped. For each hour it gives the sun’s bearing under both rules: over its subsolar point on the flat map, and from the standard solar calculation. The proof is anchored in a Bitcoin block mined at ten fifty nine in the morning at the site on the nineteenth. The session had already begun, so three photographs predate it and twelve follow it, the first at eleven oh three. Be clear about what that covers. It fixes the predicted numbers, which are ours and are there for comparison. They play no part in reading a shadow. It does not fix how the photographs were measured: that was settled afterwards. And it is not a blind test, because the same analyst wrote the file and measured the photographs.</p>
+</article>
+<article class="s" id="sol3">
+<p class="num"><a href="#sol3">Draft slide 65 of 72</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">A second session · The shadow tips</p>
+<h2>Thirteen of fifteen tips were found without the prediction</h2>
+<div class="row" style="gap:56px;align-items:flex-start">
+<img class="fig" src="img/sol_tips2.jpg" alt="Fifteen enlarged views of the end of the pointer's shadow, one per photograph, each with a ring the size of the pointer ball's shadow drawn on the rounded end where it meets the outer engraved date line. Thirteen rings are yellow and two are pink." style="width:960px;height:576px">
+<div class="col" style="width:648px;gap:16px">
+<p class="body" style="width:648px">A search of the whole bowl looks for a dark, narrow wedge with lit surface on both sides. It is told nothing about where the sun should be.</p>
+<p class="body" style="width:648px;color:#F4EFE6">In 13 of 15 photographs it lands on the pointer’s shadow (yellow rings).</p>
+<p class="body" style="width:648px">The two exceptions are pink. At the second noon photograph the search chose the edge of the photographer’s shadow. At 4:04 pm the shadow is faint, the automatic rules run along a groove, and the tip was set by eye.</p>
+<p class="note" style="width:648px">The pointer ends in a 1 mm ball. Each ring is the size of the ball’s shadow, and the reading is taken at its centre.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> The first version of this measurement looked for each shadow tip in a small window placed where the prediction said it would be. That rule would find something almost anywhere, so it was replaced. The search now covers the whole bowl, looks for a dark narrow wedge with lit surface on both sides, and is told nothing about where the sun should be. In thirteen of the fifteen photographs it lands on the pointer’s shadow, within a pixel of the earlier answer. Other dark shapes, such as groove crossings, pass the same tests; the pointer’s shadow is the answer that most search windows agree on. The two exceptions are marked in pink. In the second noon photograph the search chose the edge of the photographer’s own shadow instead. At four in the afternoon the shadow is faint and the automatic rules run on along a groove, so that tip was set by eye, and the results are given with and without it. The pointer ends in a one millimetre ball; each ring is the size of its shadow and the reading is taken at the centre.</p>
+</article>
+<article class="s" id="sol4">
+<p class="num"><a href="#sol4">Draft slide 66 of 72</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">A second session · The readings</p>
+<h2>Fifteen readings against both rules</h2>
+<table class="t nw" style="width:1664px;font-size:24px">
+<tr><th>Photograph</th><th>Measured<br>sun bearing</th><th>Sun over its<br>subsolar point</th><th>Difference</th><th>Solar calculation<br>at the photo time</th><th>Difference</th></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">19 Dec, 9:03 am *</td><td style="padding-top:1px;padding-bottom:1px">136.7° ± 0.3</td><td style="padding-top:1px;padding-bottom:1px">107.1°</td><td style="padding-top:1px;padding-bottom:1px">+29.6°</td><td style="padding-top:1px;padding-bottom:1px">136.9°</td><td style="padding-top:1px;padding-bottom:1px">−0.2°</td></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">19 Dec, 10:05 am *</td><td style="padding-top:1px;padding-bottom:1px">149.6° ± 0.5</td><td style="padding-top:1px;padding-bottom:1px">127.3°</td><td style="padding-top:1px;padding-bottom:1px">+22.4°</td><td style="padding-top:1px;padding-bottom:1px">149.6°</td><td style="padding-top:1px;padding-bottom:1px">+0.1°</td></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">19 Dec, 10:36 am *</td><td style="padding-top:1px;padding-bottom:1px">157.0° ± 0.5</td><td style="padding-top:1px;padding-bottom:1px">139.5°</td><td style="padding-top:1px;padding-bottom:1px">+17.5°</td><td style="padding-top:1px;padding-bottom:1px">156.9°</td><td style="padding-top:1px;padding-bottom:1px">+0.1°</td></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">19 Dec, 11:03 am</td><td style="padding-top:1px;padding-bottom:1px">163.6° ± 0.5</td><td style="padding-top:1px;padding-bottom:1px">151.0°</td><td style="padding-top:1px;padding-bottom:1px">+12.6°</td><td style="padding-top:1px;padding-bottom:1px">163.7°</td><td style="padding-top:1px;padding-bottom:1px">−0.1°</td></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">19 Dec, 12:04:47 pm</td><td style="padding-top:1px;padding-bottom:1px">180.6° ± 1.0</td><td style="padding-top:1px;padding-bottom:1px">179.8°</td><td style="padding-top:1px;padding-bottom:1px">+0.8°</td><td style="padding-top:1px;padding-bottom:1px">179.9°</td><td style="padding-top:1px;padding-bottom:1px">+0.7°</td></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">19 Dec, 12:04:51 pm ‡</td><td style="padding-top:1px;padding-bottom:1px">180.5° ± 1.1</td><td style="padding-top:1px;padding-bottom:1px">179.8°</td><td style="padding-top:1px;padding-bottom:1px">+0.7°</td><td style="padding-top:1px;padding-bottom:1px">179.9°</td><td style="padding-top:1px;padding-bottom:1px">+0.6°</td></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">19 Dec, 1:03 pm</td><td style="padding-top:1px;padding-bottom:1px">196.0° ± 0.4</td><td style="padding-top:1px;padding-bottom:1px">207.6°</td><td style="padding-top:1px;padding-bottom:1px">−11.6°</td><td style="padding-top:1px;padding-bottom:1px">195.5°</td><td style="padding-top:1px;padding-bottom:1px">+0.5°</td></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">20 Dec, 9:05 am</td><td style="padding-top:1px;padding-bottom:1px">137.1° ± 0.5</td><td style="padding-top:1px;padding-bottom:1px">107.3°</td><td style="padding-top:1px;padding-bottom:1px">+29.8°</td><td style="padding-top:1px;padding-bottom:1px">137.0°</td><td style="padding-top:1px;padding-bottom:1px">+0.1°</td></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">20 Dec, 10:05 am</td><td style="padding-top:1px;padding-bottom:1px">149.6° ± 0.6</td><td style="padding-top:1px;padding-bottom:1px">127.1°</td><td style="padding-top:1px;padding-bottom:1px">+22.5°</td><td style="padding-top:1px;padding-bottom:1px">149.5°</td><td style="padding-top:1px;padding-bottom:1px">+0.2°</td></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">20 Dec, 11:05 am</td><td style="padding-top:1px;padding-bottom:1px">164.1° ± 0.6</td><td style="padding-top:1px;padding-bottom:1px">151.6°</td><td style="padding-top:1px;padding-bottom:1px">+12.4°</td><td style="padding-top:1px;padding-bottom:1px">164.1°</td><td style="padding-top:1px;padding-bottom:1px">0.0°</td></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">20 Dec, 12:04 pm</td><td style="padding-top:1px;padding-bottom:1px">179.5° ± 0.3</td><td style="padding-top:1px;padding-bottom:1px">179.6°</td><td style="padding-top:1px;padding-bottom:1px">−0.1°</td><td style="padding-top:1px;padding-bottom:1px">179.8°</td><td style="padding-top:1px;padding-bottom:1px">−0.3°</td></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">20 Dec, 1:04 pm</td><td style="padding-top:1px;padding-bottom:1px">195.9° ± 0.7</td><td style="padding-top:1px;padding-bottom:1px">207.6°</td><td style="padding-top:1px;padding-bottom:1px">−11.7°</td><td style="padding-top:1px;padding-bottom:1px">195.5°</td><td style="padding-top:1px;padding-bottom:1px">+0.4°</td></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">20 Dec, 2:04 pm</td><td style="padding-top:1px;padding-bottom:1px">210.0° ± 0.3</td><td style="padding-top:1px;padding-bottom:1px">232.1°</td><td style="padding-top:1px;padding-bottom:1px">−22.1°</td><td style="padding-top:1px;padding-bottom:1px">210.1°</td><td style="padding-top:1px;padding-bottom:1px">−0.1°</td></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">20 Dec, 3:05 pm</td><td style="padding-top:1px;padding-bottom:1px">222.8° ± 0.4</td><td style="padding-top:1px;padding-bottom:1px">252.4°</td><td style="padding-top:1px;padding-bottom:1px">−29.7°</td><td style="padding-top:1px;padding-bottom:1px">222.8°</td><td style="padding-top:1px;padding-bottom:1px">−0.1°</td></tr>
+<tr><td style="padding-top:1px;padding-bottom:1px">20 Dec, 4:04 pm †</td><td style="padding-top:1px;padding-bottom:1px">234.1° ± 0.7</td><td style="padding-top:1px;padding-bottom:1px">268.6°</td><td style="padding-top:1px;padding-bottom:1px">−34.5°</td><td style="padding-top:1px;padding-bottom:1px">233.2°</td><td style="padding-top:1px;padding-bottom:1px">+0.9°</td></tr>
+</table>
+<p class="note" style="margin-top:8px;width:1664px">* before the timestamp. † tip set by eye. ‡ tip found in a window placed at the calculation. Flat map: 20.4° RMS over fifteen; 19.0° without †; 19.5° for the twelve after the stamp. Solar calculation, for comparison: 0.4° RMS. The ± is the measurement alone. Rounding the site to the nearest degree can move the calculation by up to 0.5° and the flat map by up to 1°.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Here are all fifteen. The second column is the measured bearing of the sun. The third is where the sun would be if it sat over its subsolar point on the flat map, and the fourth is the difference: thirty degrees one way at nine in the morning, nothing at noon, thirty four degrees the other way at four in the afternoon. Twenty point four degrees overall. Leave out the last row, whose tip was set by eye, and it is nineteen. The last two columns are the same standard solar calculation as the timestamped file, worked at each photograph’s time, for comparison; the measured bearings follow it to about four tenths of a degree. The plus or minus on each row is the measurement alone. Rounding the site to the nearest degree can move every row together by up to a degree against the flat map, which is small against twenty.</p>
+</article>
+<article class="s" id="sol5">
+<p class="num"><a href="#sol5">Draft slide 67 of 72</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">A second session · Checks</p>
+<h2>Six checks on the December readings</h2>
+<table class="t" style="width:1664px;font-size:24px">
+<tr><th style="width:560px">Check</th><th>Result</th></tr>
+<tr><td style="white-space:normal">Is the camera fitted to the right hour lines?</td><td style="white-space:normal">Slipped one line either way, the model’s outline misses the dial’s edge by 3.7 to 5.7 px, against 1.2 to 2.2 px as fitted. Right in 15 of 15</td></tr>
+<tr><td style="white-space:normal">Does repeating the fit move the answer?</td><td style="white-space:normal">By up to 0.4° in hour and 0.5° in date before it settles. All fits were rerun until they stopped moving</td></tr>
+<tr><td style="white-space:normal">The same tip against the nearest grooves</td><td style="white-space:normal">Agrees with the model fit to 0.5° RMS, 1.4° at worst. A check of the fit near the tip, not a second reading</td></tr>
+<tr><td style="white-space:normal">Video frames, a second camera position, 7 to 32 s later</td><td style="white-space:normal">12 frames follow the calculation to 0.5° RMS; 0.2° without one noon frame crossed by the photographer’s shadow</td></tr>
+<tr><td style="white-space:normal">Is the solar formula right?</td><td style="white-space:normal">Matches an independent library (astropy) to 0.004°</td></tr>
+<tr><td style="white-space:normal">Does the dial keep time?</td><td style="white-space:normal">Its hour lines agree with the phone clock to 1.3 minutes RMS</td></tr>
+</table>
+<p class="note" style="margin-top:12px;width:1664px">None of these is an independent measurement: one analyst, one dial model. The second noon video frame could not be measured at all. The video frames and the grooves check use the earlier tip rule.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Six checks on those readings. First, the engraved lines alone cannot tell the camera fit from one slipped sideways by a whole hour line; the model’s outer outline can, and it picks the fitted position in all fifteen. Second, repeating the fit from its own answer moved some readings by up to four tenths of a degree, so every fit was rerun until it stopped moving. Third, reading the same tip against the nearest grooves in the picture agrees to half a degree; that checks the fit near the tip, it is not a second reading. Fourth, frames from the videos taken seconds later, from a different camera position, follow the calculation to half a degree, or two tenths without one noon frame crossed by the photographer’s shadow. Fifth, the solar formula matches an independent library. Sixth, the dial keeps time to a minute and a third. None of these is independent of the analyst or the model.</p>
+</article>
+<article class="s" id="sol6">
+<p class="num"><a href="#sol6">Draft slide 68 of 72</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">A second session · Verdict and limits</p>
+<h2>December alone rules out the flat map’s sun</h2>
+<div class="row" style="gap:64px;align-items:flex-start">
+<div class="col" style="width:800px;gap:14px">
+<h3>What the session shows</h3>
+<table class="t" style="width:800px;font-size:24px">
+<tr><td style="white-space:normal">The sun’s measured bearing differs from the flat map’s by up to 34° (30° without the 4:04 pm photograph)</td></tr>
+<tr><td style="white-space:normal">From 9:05 am to 3:05 pm the sun swept 86°. The flat map says 145°. The calculation says 86°</td></tr>
+<tr><td style="white-space:normal">Let the dial point any way at all and give the flat sun any one height: 9.8° RMS still remains between the two directions, with the dial moved 37° from where it was filmed</td></tr>
+<tr><td style="white-space:normal">Let the height change for every photograph as well: 5.5° still remains</td></tr>
+</table>
+</div>
+<div class="col" style="width:800px;gap:14px">
+<h3>What it does not</h3>
+<table class="t" style="width:800px;font-size:24px">
+<tr><td style="white-space:normal">It is one site. It gives the sun’s path there, not the shape of the world</td></tr>
+<tr><td style="white-space:normal">One exception, on bearings alone: with the dial held to north, a dial at the very centre of the map, the north pole, would match to 1.9°. Nobody will mistake the filming site for the pole, where there is no sun in December</td></tr>
+<tr><td style="white-space:normal">Level and north are the photographer’s, set with a level and a compass. The shadow’s track along one date line puts north within 0.2°, without using the clock</td></tr>
+<tr><td style="white-space:normal">Date readings are taken at the centre of the pointer ball’s shadow, not its far edge, a step of 0.5°. No bearing moves by more than 0.2° either way</td></tr>
+<tr><td style="white-space:normal">Light is taken to travel straight, apart from standard atmospheric refraction: at most 0.1° of height here, and no change of bearing. One analyst, who knew April</td></tr>
+</table>
+</div>
+</div>
+<p class="note" style="margin-top:8px;width:1664px">Test as on slide 2: a sun over its subsolar point on the north-centred flat map, at any height, with light travelling in straight lines apart from standard refraction.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Taken by itself, December gives the same verdict April did. The measured bearing differs from the flat map’s by up to thirty four degrees. Between five past nine and five past three the sun swept eighty six degrees of bearing; the flat map says a hundred and forty five, the calculation eighty six. Then give the flat map more room than it asks for. Let the dial have pointed in any direction at all, and give the sun any single height: nearly ten degrees of mismatch remains, and it needs the dial turned thirty seven degrees from where it was filmed. Let the height change for every photograph too, and five and a half remain. What this does not show. It is one site. There is one exception worth naming. On bearings alone, and holding the dial to north as the compass set it, a dial standing at the very centre of the map, the north pole, would match to about two degrees, because the flat map’s sun circles that point at a steady rate. Nobody will mistake the filming site for the north pole, and in December there is no sun there to photograph. Level and north are the photographer’s own, set with a level and a compass. There is a check on north that does not use the clock: a dial turned off north sends the shadow across the date lines through the day, and here it stays on one line, which puts north within two tenths of a degree. The date readings are taken at the centre of the shadow of the ball on the pointer, not at its far edge, a step of half a degree; no bearing moves by more than two tenths of a degree either way. And the test takes light to travel in straight lines, apart from standard atmospheric refraction, which is included: at most a tenth of a degree of height in these photographs, and no change of bearing.</p>
+</article>
+<article class="s" id="cmb1">
+<p class="num"><a href="#cmb1">Draft slide 69 of 72</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Two sessions together · Side by side</p>
+<h2>Two sessions, eight months apart, give one answer</h2>
+<table class="t" style="width:1664px;font-size:25px">
+<tr><th style="width:520px"></th><th>5 April 2026</th><th>19 and 20 December 2026</th></tr>
+<tr><td>Shadow photographs</td><td>8</td><td>15</td></tr>
+<tr><td>Phone</td><td>Galaxy S22 Ultra</td><td>Galaxy S26 Ultra</td></tr>
+<tr><td>Files</td><td style="white-space:normal">Gallery screenshots, 4 raw videos</td><td style="white-space:normal">Original photographs, 18 raw videos</td></tr>
+<tr><td>Gap to the flat map, RMS</td><td>17.4°</td><td>20.4°</td></tr>
+<tr><td>Morning to evening</td><td>+17.3° to −26.4°</td><td>+29.8° to −34.5°</td></tr>
+<tr><td>Dial time against the clock, RMS</td><td>2.3 minutes</td><td>1.3 minutes</td></tr>
+<tr><td>Shadow’s far edge on the date lines</td><td>+5.8°</td><td>−23.9°</td></tr>
+<tr><td>Against the solar calculation, RMS</td><td>0.6°</td><td>0.4°</td></tr>
+</table>
+<p class="body" style="margin-top:22px;width:1664px;color:#F4EFE6">Different season, different phone, different file types. The flat map misses both times.</p>
+<p class="note" style="margin-top:10px;width:1664px">Between the sessions the shadow moved 29.8° across the date lines. The calendar says 29.7°. In both sessions the far edge sits about 0.5° beyond the calculation, the size of the 1 mm ball on the pointer. April figures are from slides 10, 15 and 21, not remeasured: its bearings are read at the far edge, December’s at the centre, a difference of up to 0.5° in bearing.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Put the two sessions side by side. Eight photographs in April, fifteen in December. A different phone. Screenshots and four videos in April; original files and eighteen videos in December. The flat map misses by seventeen degrees in April and twenty in December, with the same change of sign through the day. The dial keeps time to a couple of minutes both times. And between the two sessions the shadow moved twenty nine point eight degrees across the dial’s date lines, where the calendar says twenty nine point seven. Different season, different phone, different kinds of file. The flat map misses both times.</p>
+</article>
+<article class="s" id="cmb2">
+<p class="num"><a href="#cmb2">Draft slide 70 of 72</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Two sessions together · The pattern</p>
+<h2>The flat map fails the same way in both seasons, and by more in winter</h2>
+<div class="row" style="gap:56px;align-items:flex-start">
+<div class="col" style="width:900px;gap:6px">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="813" height="470"><line x1="90" y1="450.0" x2="880" y2="450.0" stroke="#3A5375" stroke-width="1" opacity="0.5"/><text x="78" y="458.0" text-anchor="end" font-size="24" fill="#8FA3BA">−40°</text><line x1="90" y1="396.2" x2="880" y2="396.2" stroke="#3A5375" stroke-width="1" opacity="0.5"/><text x="78" y="404.2" text-anchor="end" font-size="24" fill="#8FA3BA">−30°</text><line x1="90" y1="342.5" x2="880" y2="342.5" stroke="#3A5375" stroke-width="1" opacity="0.5"/><text x="78" y="350.5" text-anchor="end" font-size="24" fill="#8FA3BA">−20°</text><line x1="90" y1="288.8" x2="880" y2="288.8" stroke="#3A5375" stroke-width="1" opacity="0.5"/><text x="78" y="296.8" text-anchor="end" font-size="24" fill="#8FA3BA">−10°</text><line x1="90" y1="235.0" x2="880" y2="235.0" stroke="#3A5375" stroke-width="2" opacity="1"/><text x="78" y="243.0" text-anchor="end" font-size="24" fill="#8FA3BA">0°</text><line x1="90" y1="181.2" x2="880" y2="181.2" stroke="#3A5375" stroke-width="1" opacity="0.5"/><text x="78" y="189.2" text-anchor="end" font-size="24" fill="#8FA3BA">+10°</text><line x1="90" y1="127.5" x2="880" y2="127.5" stroke="#3A5375" stroke-width="1" opacity="0.5"/><text x="78" y="135.5" text-anchor="end" font-size="24" fill="#8FA3BA">+20°</text><line x1="90" y1="73.8" x2="880" y2="73.8" stroke="#3A5375" stroke-width="1" opacity="0.5"/><text x="78" y="81.8" text-anchor="end" font-size="24" fill="#8FA3BA">+30°</text><line x1="90" y1="20.0" x2="880" y2="20.0" stroke="#3A5375" stroke-width="1" opacity="0.5"/><text x="78" y="28.0" text-anchor="end" font-size="24" fill="#8FA3BA">+40°</text><text x="129.5" y="482" text-anchor="middle" font-size="24" fill="#8FA3BA">−4 h</text><text x="287.5" y="482" text-anchor="middle" font-size="24" fill="#8FA3BA">−2 h</text><text x="445.5" y="482" text-anchor="middle" font-size="24" fill="#8FA3BA">0 h</text><text x="603.5" y="482" text-anchor="middle" font-size="24" fill="#8FA3BA">+2 h</text><text x="761.5" y="482" text-anchor="middle" font-size="24" fill="#8FA3BA">+4 h</text><text x="485.0" y="514" text-anchor="middle" font-size="24" fill="#8FA3BA">time from local noon</text><polyline fill="none" stroke="#F5A524" stroke-width="3" opacity="0.6" points="291.8,142.2 365.6,174.0 446.4,231.0 522.9,292.7 605.8,317.3 683.9,343.1 761.5,359.5 842.4,376.9"/><circle cx="291.8" cy="142.2" r="7" fill="#F5A524"/><circle cx="365.6" cy="174.0" r="7" fill="#F5A524"/><circle cx="446.4" cy="231.0" r="7" fill="#F5A524"/><circle cx="522.9" cy="292.7" r="7" fill="#F5A524"/><circle cx="605.8" cy="317.3" r="7" fill="#F5A524"/><circle cx="683.9" cy="343.1" r="7" fill="#F5A524"/><circle cx="761.5" cy="359.5" r="7" fill="#F5A524"/><circle cx="842.4" cy="376.9" r="7" fill="#F5A524"/><polyline fill="none" stroke="#58B4E5" stroke-width="3" opacity="0.6" points="207.1,76.1 207.9,74.6 286.8,113.9 287.5,114.9 328.8,140.8 364.5,167.3 366.3,168.2 444.3,235.5 444.9,230.7 445.0,231.2 522.3,297.9 522.4,297.4 601.4,354.0 681.8,394.5 758.9,420.4"/><circle cx="207.1" cy="76.1" r="7" fill="#58B4E5"/><circle cx="207.9" cy="74.6" r="7" fill="#58B4E5"/><circle cx="286.8" cy="113.9" r="7" fill="#58B4E5"/><circle cx="287.5" cy="114.9" r="7" fill="#58B4E5"/><circle cx="328.8" cy="140.8" r="7" fill="#58B4E5"/><circle cx="364.5" cy="167.3" r="7" fill="#58B4E5"/><circle cx="366.3" cy="168.2" r="7" fill="#58B4E5"/><circle cx="444.3" cy="235.5" r="7" fill="#58B4E5"/><circle cx="444.9" cy="230.7" r="7" fill="#58B4E5"/><circle cx="445.0" cy="231.2" r="7" fill="#58B4E5"/><circle cx="522.3" cy="297.9" r="7" fill="#58B4E5"/><circle cx="522.4" cy="297.4" r="7" fill="#58B4E5"/><circle cx="601.4" cy="354.0" r="7" fill="#58B4E5"/><circle cx="681.8" cy="394.5" r="7" fill="#58B4E5"/><circle cx="758.9" cy="420.4" r="7" fill="#58B4E5"/><circle cx="291.8" cy="230.7" r="4" fill="#F4EFE6"/><circle cx="365.6" cy="232.4" r="4" fill="#F4EFE6"/><circle cx="446.4" cy="231.6" r="4" fill="#F4EFE6"/><circle cx="522.9" cy="235.9" r="4" fill="#F4EFE6"/><circle cx="605.8" cy="229.7" r="4" fill="#F4EFE6"/><circle cx="683.9" cy="235.6" r="4" fill="#F4EFE6"/><circle cx="761.5" cy="236.0" r="4" fill="#F4EFE6"/><circle cx="842.4" cy="238.5" r="4" fill="#F4EFE6"/><circle cx="207.1" cy="236.0" r="4" fill="#F4EFE6"/><circle cx="287.5" cy="234.6" r="4" fill="#F4EFE6"/><circle cx="328.8" cy="234.7" r="4" fill="#F4EFE6"/><circle cx="364.5" cy="235.5" r="4" fill="#F4EFE6"/><circle cx="444.9" cy="231.2" r="4" fill="#F4EFE6"/><circle cx="445.0" cy="231.6" r="4" fill="#F4EFE6"/><circle cx="522.4" cy="232.4" r="4" fill="#F4EFE6"/><circle cx="207.9" cy="234.3" r="4" fill="#F4EFE6"/><circle cx="286.8" cy="234.0" r="4" fill="#F4EFE6"/><circle cx="366.3" cy="235.0" r="4" fill="#F4EFE6"/><circle cx="444.3" cy="236.6" r="4" fill="#F4EFE6"/><circle cx="522.3" cy="233.0" r="4" fill="#F4EFE6"/><circle cx="601.4" cy="235.5" r="4" fill="#F4EFE6"/><circle cx="681.8" cy="235.4" r="4" fill="#F4EFE6"/><circle cx="758.9" cy="230.1" r="4" fill="#F4EFE6"/><text x="105.8" y="52.2" font-size="24" font-weight="600" fill="#58B4E5">December</text><text x="105.8" y="170.5" font-size="24" font-weight="600" fill="#F5A524">April</text><text x="832.6" y="208.1" text-anchor="end" font-size="24" fill="#F4EFE6">against the solar calculation</text></svg>
+<p class="note" style="width:900px">Measured sun bearing minus the bearing of a sun over its subsolar point on the flat map. Small pale dots: the same 23 readings minus the standard solar calculation.</p>
+</div>
+<div class="col" style="width:708px;gap:18px">
+<p class="body" style="width:708px">Both curves cross zero at noon and run to opposite signs either side of it.</p>
+<p class="body" style="width:708px">In December the subsolar point is 23° south of the equator, farther from the site on the flat map, and the mismatch grows: three hours after noon it is 30°, against 20° in April.</p>
+<p class="body" style="width:708px;color:#F4EFE6">One rule for the sun has to fit both seasons. Shifting the clock moves a whole curve sideways. Changing the height moves nothing. Neither brings either curve to zero.</p>
+<p class="body" style="width:708px">Nor does moving the site. With the dial held to north, the best single site for both sessions still misses by 7.3° RMS.</p>
+</div>
+</div>
+</div></div>
+<p class="narr"><strong>Narration.</strong> This is the difference between where the sun was measured and where the flat map puts it, through the day, for both sessions. April in orange, December in blue. Both curves cross zero at noon, as any rule that puts the sun due south at noon must, and run to opposite signs on either side. In December the subsolar point is twenty three degrees south of the equator, farther from the site on the flat map, and the mismatch is larger: three hours after noon it is thirty degrees, against twenty in April. The small pale dots along the zero line are the same twenty three readings against the standard solar calculation. Whatever rule is proposed for the flat map’s sun has to fit both seasons at once. Shifting the clock slides a whole curve sideways. Changing the height of the sun does not move a bearing at all. Neither brings either curve to zero. Nor does moving the site: with the dial held to north, as the compass set it, the best single place on the map for both sessions still misses by seven point three degrees.</p>
+</article>
+<article class="s" id="cmb3">
+<p class="num"><a href="#cmb3">Draft slide 71 of 72</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Two sessions together · The dial and its model</p>
+<h2>The printed dial has the shape in the model file, in both sessions</h2>
+<div class="row" style="gap:48px;align-items:flex-start">
+<img class="fig" src="img/sol_outline.jpg" alt="An April photograph and a December photograph of the dial, each with the model's outer outline drawn over it in green, and the same outline tilted two degrees either way in red and magenta" style="width:940px;height:380px">
+<div class="col" style="width:676px;gap:12px">
+<p class="body" style="width:676px">The camera is placed using the engraved lines only. The model’s outer outline is then drawn (green), and tilted 2° either way (red, magenta).</p>
+<table class="t" style="width:676px;font-size:24px">
+<tr><th>Pictures</th><th>Body against lines</th></tr>
+<tr><td>December, 15</td><td>+0.24° mean (−0.2° to +0.4°)</td></tr>
+<tr><td>April, 12</td><td>0.0°, scatter 0.35°</td></tr>
+<tr><td style="white-space:normal">Known 1° turn fed to the check</td><td>−1.04° and +0.96°</td></tr>
+</table>
+</div>
+</div>
+<p class="body" style="margin-top:16px;width:1664px;color:#F4EFE6">A dial cut for 36° would show 1°. Neither session does. This does not depend on when the file was posted.</p>
+<p class="note" style="margin-top:8px;width:1664px">The 35° file was uploaded to the photographer’s public folder on 4 December 2026, after the April session. His 36° file, uploaded on 5 April, is a different build (slide 4) with the same outer body to 0.03 mm, so a 36° axis sits 1° differently against it; it supplied the shape for the synthetic test. Refitting moves any one picture by 0.1° to 0.2°. The check sees tilt only: not line spacing, not the pointer’s height. December’s 0.24° is small but steady.</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> A fair question about April is whether the model used to read the photographs really is the dial that was photographed. The file for this thirty five degree dial was uploaded to the photographer’s public folder on the fourth of December, after the April session. So here is a check that does not depend on the file’s date. Place the camera using the engraved lines only, then see where the model’s outer body falls against the edges of the real object. The photographer’s thirty six degree file has the same outer body to three hundredths of a millimetre, so a dial cut for thirty six degrees would show the body one degree off the lines. As a test, a body turned by a known one degree was fed to the check, and it returned one degree. The December photographs show a quarter of a degree on average, small but steady. The April pictures show zero, with a scatter of a third of a degree. The check sees tilt only. It says nothing about line spacing or the height of the pointer.</p>
+</article>
+<article class="s" id="cmb4">
+<p class="num"><a href="#cmb4">Draft slide 72 of 72</a></p>
+<div class="frame"><div class="slide">
+<p class="eyebrow">Two sessions together · Where this leaves the question</p>
+<h2>What the two sessions support, and what they still do not</h2>
+<div class="row" style="gap:64px;align-items:flex-start">
+<div class="col" style="width:800px;gap:14px">
+<h3>Supported</h3>
+<table class="t" style="width:800px;font-size:25px">
+<tr><td style="white-space:normal">A sun over its subsolar point on the flat map is excluded on two dates, in two seasons, by 17° and 20°</td></tr>
+<tr><td style="white-space:normal">The result survives a change of season, phone, file type and camera position</td></tr>
+<tr><td style="white-space:normal">The December predicted values were timestamped before twelve of the photographs</td></tr>
+<tr><td style="white-space:normal">The dial works as a clock to about 2 minutes in both sessions, and as a calendar to about 3 days in April. No single site on the map fits both: 7.3° RMS at best</td></tr>
+</table>
+</div>
+<div class="col" style="width:800px;gap:14px">
+<h3>Not claimed</h3>
+<table class="t" style="width:800px;font-size:25px">
+<tr><td style="white-space:normal">That this by itself proves a globe. One site can support that model; it cannot rule out all others</td></tr>
+<tr><td style="white-space:normal">That every flat model fails. A sun freed from the map, or light that bends in ways the laws and observations of physics do not support, can match any path and cannot be tested here</td></tr>
+<tr><td style="white-space:normal">That it is independent. One photographer, one site, one analyst</td></tr>
+</table>
+</div>
+</div>
+<p class="note" style="margin-top:18px;width:1664px">More sites, other analysts and a sealed prediction from anyone who expects a different result remain welcome (slides 39 and 62).</p>
+</div></div>
+<p class="narr"><strong>Narration.</strong> Where does this leave the question the deck started with? Supported: a sun over its subsolar point on the flat map is excluded on two dates, in two seasons, by seventeen and twenty degrees. The result survives a change of season, of phone, of file type, and of camera position. The December predicted values were timestamped before twelve of the photographs. In both sessions the dial works as a clock to about two minutes, and in April as a calendar to about three days. And no single site on the map fits both sessions: with the dial held to north, the best one still misses by seven degrees. Not claimed: that this by itself proves a globe. One site gives the sun’s path at that site: it can support that model, but it cannot rule out every other. That every flat model fails, because a sun freed from the map, or light that bends in ways the laws and observations of physics do not support, can match any path and so cannot be tested this way. And that it is independent, because it is one photographer, one site and one analyst. More sites, other analysts, and a sealed prediction from anyone who expects a different result remain welcome.</p>
+</article>
+<footer>Draft for review, 23 December 2026. Not for circulation. &middot; <a href="/">funwithscience.net</a></footer>
+</div>
+<script>
+(function(){function fit(){document.querySelectorAll('.frame').forEach(function(f){f.style.setProperty('--k',f.clientWidth/1920);});}
+fit();window.addEventListener('resize',fit);})();
+</script>
+</body>
+</html>
